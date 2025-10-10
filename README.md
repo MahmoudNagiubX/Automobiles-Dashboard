@@ -77,11 +77,12 @@ The dashboard will feature **Key Performance Indicators (KPIs)** to summarize:
 
 ## 📁 File Structure
 📦 Automobile-Dashboard
+
 ┣ 📊 Automobiles Dashboard.pbix
 
-┣ 🖼️ images/
+┣ 📄 Automobiles_data.csv
 
-┣ dashboard-preview.png
+┣ 🖼️ dashboard-preview.png
 
 ┗ 📄 README.md
 
