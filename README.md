@@ -57,8 +57,7 @@ The dashboard will feature **Key Performance Indicators (KPIs)** to summarize:
 ---
 
 ## 🖼️ Dashboard Preview
-> ![Automobile Dashboard Preview](./images/dashboard-preview.png)
-> *(Add your screenshot here — for example, the image you exported from Power BI.)*
+> ![Automobile Dashboard Preview](Dashboard.png)
 
 ---
 
