@@ -46,7 +46,7 @@ The dashboard presents clear, interactive visuals that allow users to explore mu
 
 ---
 
-## 🧮 KPI Metrics (Coming Soon)
+## 🧮 KPI Metrics
 The dashboard will feature **Key Performance Indicators (KPIs)** to summarize:
 - Average Car Price  
 - Average Horsepower  
