@@ -1,21 +1,33 @@
-<div align="center">
+<a id="top"></a>
 
-<img src="docs/images/banner.webp" alt="Automobiles Dashboard: 205 cars on one Power BI page, covering price, power and fuel" width="100%" />
+<p align="center">
+  <img src="docs/images/banner.webp" alt="Automobiles Dashboard: 205 cars on one Power BI page, covering price, power and fuel" width="100%" />
+</p>
 
-**An interactive Power BI page for exploring what drives the price of 205 cars.**
+<p align="center">
+  <img src="https://img.shields.io/badge/tool-Power%20BI-B45309?style=flat-square" alt="tool: Power BI" />
+  <img src="https://img.shields.io/badge/data-205%20cars-B45309?style=flat-square" alt="data: 205 cars" />
+  <img src="https://img.shields.io/badge/format-.pbix-B45309?style=flat-square" alt="format: .pbix" />
+</p>
 
-<img src="https://img.shields.io/badge/Power%20BI-B45309?style=for-the-badge" alt="Power BI" />
-<img src="https://img.shields.io/badge/Power%20Query-B45309?style=for-the-badge" alt="Power Query" />
-<img src="https://img.shields.io/badge/DAX-B45309?style=for-the-badge" alt="DAX" />
+<p align="center">
+  <a href="#overview"><b>Overview</b></a> &nbsp;•&nbsp; <a href="#findings"><b>Findings</b></a> &nbsp;•&nbsp; <a href="#getting-started"><b>Getting started</b></a> &nbsp;•&nbsp; <a href="#limitations"><b>Limitations</b></a>
+</p>
 
-</div>
+<p align="center">
+  <img src="docs/images/dashboard.webp" alt="Power BI dashboard with charts for price by aspiration, fuel type, horsepower, body style and drive wheels" width="100%" />
+</p>
 
-<img src="docs/images/dashboard.webp" alt="Power BI dashboard with charts for price by aspiration, fuel type, horsepower, body style and drive wheels" width="100%" />
+## Overview
 
-## What it shows
+An interactive Power BI page for exploring what drives the price of 205 cars. Click any bar or slice and the rest of the page follows.
+
+The same data is explored with SQL in [Automobiles Analysis](https://github.com/MahmoudNagiubX/Automobiles-Analysis).
+
+## Findings
 
 | Question | Answer in the data |
-|---|---|
+| :--- | :--- |
 | Which body style is most common? | Sedans, 96 of the 205 cars, then 70 hatchbacks |
 | How many cars run on diesel? | 20. They average 15,838, against 13,000 for petrol |
 | Does a turbo cost more? | Yes, on average: 16,298 against 12,611 |
@@ -23,7 +35,15 @@
 
 The averages come straight from [`automobiles_data.csv`](automobiles_data.csv).
 
-## Open it
+## Built with
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-B45309?style=for-the-badge" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Power%20Query-B45309?style=for-the-badge" alt="Power Query" />
+  <img src="https://img.shields.io/badge/DAX-B45309?style=for-the-badge" alt="DAX" />
+</p>
+
+## Getting started
 
 1. Download [`Automobiles Dashboard.pbix`](Automobiles%20Dashboard.pbix).
 2. Open it in Power BI Desktop, which is free and runs on Windows.
@@ -34,14 +54,14 @@ The averages come straight from [`automobiles_data.csv`](automobiles_data.csv).
 - The card labelled "Average Car Price" shows 3M, which is the **total** price of all the cars. The real average is about 13,277.
 - Most charts add prices up, so groups with more cars look bigger. Use the averages above to compare groups.
 
-## Related
-
-The same data, explored with SQL: [Automobiles Analysis](https://github.com/MahmoudNagiubX/Automobiles-Analysis).
-
 ## Data
 
-[Kaggle automobile dataset](https://www.kaggle.com/datasets/mrushan3/automobile-dataset)
+The data comes from the [Kaggle automobile dataset](https://www.kaggle.com/datasets/mrushan3/automobile-dataset).
 
-## Author
+---
 
-Built by **Mahmoud Nagiub**, Software Engineering student at the Egyptian Chinese University. More projects on [my GitHub profile](https://github.com/MahmoudNagiubX).
+<p align="center">
+  Built by <a href="https://github.com/MahmoudNagiubX"><b>Mahmoud Nagiub</b></a>, Software Engineering student at the Egyptian Chinese University
+  <br />
+  <a href="https://github.com/MahmoudNagiubX">GitHub</a> &nbsp;•&nbsp; <a href="https://www.linkedin.com/in/mahmoudnagiubb/">LinkedIn</a> &nbsp;•&nbsp; <a href="#top">Back to top</a>
+</p>
