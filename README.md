@@ -22,6 +22,13 @@
 
 An interactive Power BI page for exploring what drives the price of 205 cars. Click any bar or slice and the rest of the page follows.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/animated/filter-dark.svg" />
+    <img src="docs/animated/filter-light.svg" alt="A cursor clicks the turbo filter and the average price bars change." width="100%" />
+  </picture>
+</p>
+
 The same data is explored with SQL in [Automobiles Analysis](https://github.com/MahmoudNagiubX/Automobiles-Analysis).
 
 ## Findings
