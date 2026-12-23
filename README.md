@@ -58,7 +58,7 @@ The averages come straight from [`automobiles_data.csv`](automobiles_data.csv).
 
 ## Limitations
 
-- The card labelled "Average Car Price" shows 3M, which is the **total** price of all the cars. The real average is about 13,277.
+- The picture here was taken before a correction. Its "Average Car Price" card shows 3M, the total price of all the cars. The file now shows the average, about 13,277.
 - Most charts add prices up, so groups with more cars look bigger. Use the averages above to compare groups.
 
 ## Data
